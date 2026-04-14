@@ -1,0 +1,14 @@
+{
+  "name": "devcourses-lab2",
+  "version": "1.0.0",
+  "description": "MySQL + Sequelize ORM — ЛР №2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sequelize": "^6.37.3",
+    "mysql2": "^3.9.4"
+  }
+}
